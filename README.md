@@ -1,2 +1,2 @@
 # cryptanalysis-toolkit
-Toolkit I developed myself to cracking CTF-style ciphers
+Toolkit I developed myself to crack CTF-style ciphers
